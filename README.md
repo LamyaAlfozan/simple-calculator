@@ -1,2 +1,2 @@
 # simple-calculator
-built while learning front-end development using HTML, CSS, and JavaScript.
+Beginner web calculator built using HTML, CSS, and JavaScript as part of my learning journey.
